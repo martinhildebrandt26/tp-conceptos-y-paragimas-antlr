@@ -3,13 +3,7 @@
 **Materia:** Conceptos y Paradigmas de Lenguajes de Programación (2026)  
 **Carrera:** Licenciatura en Sistemas  
 **Equipo Docente:** Ing. Elida Leoni / Lic. Tomas Silvestre  
-
-## Integrantes del Grupo
-* **Martín Hildebrandt**
-* *[Completar con el nombre del segundo integrante]*
-
-## Variante Asignada
-* **Variante 1:** Estructura de iteración con condición al inicio (`mientras` / `while`).
+* **Alumno** Martin Hildebrandt
 
 ---
 
