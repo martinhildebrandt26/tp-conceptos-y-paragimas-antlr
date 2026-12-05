@@ -36,13 +36,11 @@
 4. **Precedencia de Operadores:** Definida directamente en las reglas de la gramática (`primaryExpression` $\rightarrow$ `unaryExpression` $\rightarrow$ `multiplicativeExpression` $\rightarrow$ `additiveExpression` $\rightarrow$ `relationalExpression` $\rightarrow$ `equalityExpression` $\rightarrow$ `logicalAndExpression` $\rightarrow$ `logicalOrExpression`) para garantizar la evaluación matemática y lógica correcta sin ambigüedades.
 
 ---
-## Instrucciones y recomendaciones de compilación
-
-**La raíz del proyecto contiene el archivo "prueba.txt", cuyo contenido es leído y ejecutado por el intérprete. Se puede modificar este archivo para probar las distintas funcionalidades y validaciones del lenguaje. Para ejecutar el proyecto, primero es necesario compilar y generar las clases de ANTLR ejecutando en la terminal el comando "mvn compile". Luego, se puede utilizar la interfaz de Visual Studio Code para ejecutar la clase Main (ya configurada en el archivo launch.json del proyecto para leer "prueba.txt") o ejecutarlo desde la terminal con "mvn exec:java -Dexec.args=prueba.txt".**
----
 
 ## Estructura del Proyecto
 El repositorio incluye únicamente el código fuente y la configuración del proyecto (excluyendo los archivos autogenerados por ANTLR en `target/`):
+
+La raíz del proyecto contiene el archivo "prueba.txt", cuyo contenido es leído y ejecutado por el intérprete. Se puede modificar este archivo para probar las distintas funcionalidades y validaciones del lenguaje. Para ejecutar el proyecto, primero es necesario compilar y generar las clases de ANTLR ejecutando en la terminal el comando "mvn compile". Luego, se puede utilizar la interfaz de Visual Studio Code para ejecutar la clase Main (ya configurada en el archivo launch.json del proyecto para leer "prueba.txt") o ejecutarlo desde la terminal con "mvn exec:java -Dexec.args=prueba.txt".
 
 ```text
 tp-interprete/
