@@ -38,7 +38,7 @@
 ---
 ## Instrucciones y recomendaciones de compilación
 
-La raíz del proyecto contiene el archivo "prueba.txt", cuyo contenido es leído y ejecutado por el intérprete. Se puede modificar este archivo para probar las distintas funcionalidades y validaciones del lenguaje. Para ejecutar el proyecto, primero es necesario compilar y generar las clases de ANTLR ejecutando en la terminal el comando "mvn compile". Luego, se puede utilizar la interfaz de Visual Studio Code para ejecutar la clase Main (ya configurada en el archivo launch.json del proyecto para leer "prueba.txt") o ejecutarlo desde la terminal con "mvn exec:java -Dexec.args=prueba.txt".
+**La raíz del proyecto contiene el archivo "prueba.txt", cuyo contenido es leído y ejecutado por el intérprete. Se puede modificar este archivo para probar las distintas funcionalidades y validaciones del lenguaje. Para ejecutar el proyecto, primero es necesario compilar y generar las clases de ANTLR ejecutando en la terminal el comando "mvn compile". Luego, se puede utilizar la interfaz de Visual Studio Code para ejecutar la clase Main (ya configurada en el archivo launch.json del proyecto para leer "prueba.txt") o ejecutarlo desde la terminal con "mvn exec:java -Dexec.args=prueba.txt".**
 ---
 
 ## Estructura del Proyecto
