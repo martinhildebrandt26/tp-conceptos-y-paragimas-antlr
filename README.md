@@ -36,7 +36,7 @@
 4. **Precedencia de Operadores:** Definida directamente en las reglas de la gramática (`primaryExpression` $\rightarrow$ `unaryExpression` $\rightarrow$ `multiplicativeExpression` $\rightarrow$ `additiveExpression` $\rightarrow$ `relationalExpression` $\rightarrow$ `equalityExpression` $\rightarrow$ `logicalAndExpression` $\rightarrow$ `logicalOrExpression`) para garantizar la evaluación matemática y lógica correcta sin ambigüedades.
 
 ---
-# Instrucciones y recomendaciones de compilación
+## Instrucciones y recomendaciones de compilación
 
 La raíz del proyecto contiene el archivo "prueba.txt", cuyo contenido es leído y ejecutado por el intérprete. Se puede modificar este archivo para probar las distintas funcionalidades y validaciones del lenguaje.
 
