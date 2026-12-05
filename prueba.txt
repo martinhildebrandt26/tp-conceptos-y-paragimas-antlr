@@ -1,0 +1,40 @@
+// ==========================================
+// PRUEBA COMPLETA DE MINILANG
+// ==========================================
+
+// 1. Declaracion de variables con todos los tipos soportados
+variable nota : real = 8;
+variable nombre : palabra = "Juan";
+variable aprobado : bool = falso;
+variable contador : entero;
+
+// 2. Asignacion y expresiones aritmeticas
+contador = 0;
+variable calculo : entero = (10 + 5) * 2 - 4 / 2;
+variable negativo : entero = -15;
+
+imprimir("Alumno:");
+imprimir(nombre);
+imprimir("Resultado calculo:");
+imprimir(calculo);
+
+// 3. Expresiones relacionales y logicas
+si (nota >= 4.0 && !aprobado) {
+    aprobado = verdadero;
+}
+
+// 4. Condicional si - sino
+si (aprobado == verdadero || nota >= 4.0) {
+    imprimir("aprobado");
+} sino {
+    imprimir("desaprobado");
+}
+
+// 5. Bucle mientras (Variante asignada)
+imprimir("Iniciando conteo:");
+mientras (contador < 5) {
+    imprimir(contador);
+    contador = contador + 1;
+}
+
+imprimir("Fin de la ejecucion");
